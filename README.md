@@ -1,55 +1,62 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,50:EF93C4,100:FF69B4&height=200&section=header&text=SANJEEV%20M.V.&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,40:8A2BE2,75:FF1493,100:EF93C4&height=240&section=header&text=SANJEEV%20M.V.&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
 
-# Hey there, I'm Sanjeev M.V. 👋
-
-### AI & Data Science Student | Developer | Tech Enthusiast
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+MVCORE+AI+Assistant;Developing+RideGuard-AI;Code+%E2%80%A2+Create+%E2%80%A2+Innovate" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2500&pause=900&color=FF69B4&center=true&vCenter=true&width=700&lines=AI+%26+DATA+SCIENCE+STUDENT;DEVELOPER+%7C+INNOVATOR;BUILDING+MVCORE+AI;CODE+%E2%80%A2+CREATE+%E2%80%A2+INNOVATE" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=mvsanjeev21&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge"/>
-<img src="https://img.shields.io/github/followers/mvsanjeev21?style=for-the-badge&color=F8BBD0"/>
-<img src="https://img.shields.io/github/stars/mvsanjeev21?style=for-the-badge&color=FF69B4"/>
+<a href="https://github.com/mvsanjeev21">
+<img src="https://img.shields.io/badge/GitHub-mvsanjeev21-181717?style=for-the-badge&logo=github"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=mvsanjeev21&style=for-the-badge&color=FF1493&label=VISITORS"/>
 
 </div>
 
 ---
 
-## 💗 ABOUT ME
+<div align="center">
+
+# ✦ THE DEVELOPER BEHIND THE CODE ✦
+
+</div>
 
 <table>
 <tr>
-<td width="65%" valign="middle">
+<td width="60%" valign="middle">
 
-### 👨‍💻 Who Am I?
+## 👋 Hello, I'm Sanjeev!
 
-I'm **Sanjeev M.V.**, pursuing Artificial Intelligence and Data Science at KPR Institute of Engineering and Technology.
+🎓 Artificial Intelligence & Data Science student at **KPR Institute of Engineering and Technology**.
 
-- 🎓 B.E. Artificial Intelligence & Data Science
-- 🤖 Developing my personal AI assistant — **MVCORE**
-- 🚀 Working on **RideGuard-AI**
-- 💻 Interested in Web Development
-- 🧠 Exploring Artificial Intelligence
-- 🏆 Participating in Hackathons
-- 🌱 Continuously learning new technologies
-- 🎯 Building technology-driven solutions
-
-**My Motto:** Dream Big. Build Smart. Innovate Always.
-
-</td>
-
-<td width="35%" align="center" valign="middle">
-
-<img src="assets/sanjeev-profile.jpg" width="260" alt="Sanjeev M.V. Profile Photo"/>
+I enjoy exploring technology, developing creative projects and turning ideas into digital experiences.
 
 <br/>
 
-**SANJEEV M.V.**
+**CURRENT INTERESTS**
 
-*Code • Create • Innovate*
+- 🤖 Artificial Intelligence
+- 🧠 Data Science
+- 💻 Web Development
+- ⚡ AI-powered Applications
+- 🚀 Hackathons & Innovation
+
+<br/>
+
+**MY PROJECTS**
+
+- `MVCORE` — Personal AI Assistant
+- `RideGuard-AI` — Women's Safety Project
+
+</td>
+
+<td width="40%" align="center" valign="middle">
+
+<img src="assets/sanjeev-profile.png" width="290" alt="Sanjeev M.V. Transparent Portrait"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/CREATOR-MVCORE-FF1493?style=for-the-badge"/>
 
 </td>
 </tr>
@@ -57,80 +64,94 @@ I'm **Sanjeev M.V.**, pursuing Artificial Intelligence and Data Science at KPR I
 
 ---
 
-## 🛠️ TECH STACK
-
 <div align="center">
 
-### Programming
-<img src="https://skillicons.dev/icons?i=c,html,css&theme=dark"/>
+# ⚡ MY TECH UNIVERSE
 
-### Tools & Platforms
-<img src="https://skillicons.dev/icons?i=github,git,vscode&theme=dark"/>
+### Languages
 
-### Exploring
-<img src="https://img.shields.io/badge/Artificial_Intelligence-Exploring-FF69B4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data_Science-Learning-EF93C4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI_Agents-Exploring-F8BBD0?style=for-the-badge"/>
+<img src="https://skillicons.dev/icons?i=c,python,html,css,js&theme=dark"/>
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=github,git,vscode,figma&theme=dark"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DATA_SCIENCE-FF1493?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/WEB_DEVELOPMENT-00C2FF?style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 🚀 FEATURED PROJECTS
-
 <div align="center">
 
-<a href="https://mvsanjeev21.github.io/RideGuard-AI/">
-<img src="https://img.shields.io/badge/RideGuard--AI-Women's_Safety_Project-FF69B4?style=for-the-badge"/>
-</a>
+# 🚀 PROJECT SHOWCASE
 
-**RideGuard-AI**
+</div>
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+### 🤖 MVCORE
+
+<img src="https://img.shields.io/badge/PERSONAL_AI_ASSISTANT-8A2BE2?style=for-the-badge"/>
+
+Your personal AI assistant project.
+
+</td>
+<td width="50%" align="center">
+
+### 🛡️ RideGuard-AI
+
+<img src="https://img.shields.io/badge/WOMEN'S_SAFETY-FF1493?style=for-the-badge"/>
 
 An AI-focused women's safety project.
 
 <br/>
 
-<img src="https://img.shields.io/badge/MVCORE-Personal_AI_Assistant-EF93C4?style=for-the-badge"/>
+<a href="https://mvsanjeev21.github.io/RideGuard-AI/">VISIT PROJECT ↗</a>
 
-**MVCORE**
-
-My personal AI assistant project.
-
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 GITHUB ANALYTICS
-
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mvsanjeev21&show_icons=true&theme=radical&hide_border=true&title_color=FF69B4&icon_color=EF93C4"/>
+# 📊 GITHUB PERFORMANCE
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mvsanjeev21&layout=compact&theme=radical&hide_border=true&title_color=FF69B4"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mvsanjeev21&show_icons=true&theme=tokyonight&hide_border=true&title_color=FF69B4&icon_color=BF5FFF"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mvsanjeev21&layout=compact&theme=tokyonight&hide_border=true&title_color=FF69B4"/>
 
 <br/><br/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=mvsanjeev21&theme=radical&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0"/>
+<img width="80%" src="https://streak-stats.demolab.com?user=mvsanjeev21&theme=tokyonight&hide_border=true&ring=FF1493&fire=BF5FFF&currStreakLabel=FF69B4"/>
 
 </div>
 
 ---
 
-## 📈 CONTRIBUTION ACTIVITY
-
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mvsanjeev21&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true"/>
+# 🌌 CONTRIBUTION ACTIVITY
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mvsanjeev21&bg_color=090014&color=F8BBD0&line=FF1493&point=BF5FFF&area=true&hide_border=true"/>
 
 </div>
 
 ---
 
-## 🐍 CONTRIBUTION SNAKE
-
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mvsanjeev21/mvsanjeev21/output/github-contribution-grid-snake.svg" alt="Contribution Snake"/>
+# 🐍 CONTRIBUTION SNAKE
+
+<img src="https://raw.githubusercontent.com/mvsanjeev21/mvsanjeev21/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/>
 
 </div>
 
@@ -166,28 +187,22 @@ jobs:
 
 ---
 
-## 🌐 CONNECT WITH ME
-
 <div align="center">
 
+# 🌐 LET'S CONNECT
+
 <a href="https://github.com/mvsanjeev21">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://mvsanjeev21.github.io/RideGuard-AI/">
-<img src="https://img.shields.io/badge/Portfolio-RideGuard--AI-FF69B4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-FF1493?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
-</div>
+<br/><br/>
 
----
+### ✨ DREAM BIG. BUILD SMART. INNOVATE ALWAYS.
 
-<div align="center">
-
-### 💗 KEEP BUILDING. KEEP INNOVATING.
-
-*"Turning imagination into innovation."*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,50:EF93C4,100:FF69B4&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,40:8A2BE2,75:FF1493,100:EF93C4&height=150&section=footer"/>
 
 </div>
