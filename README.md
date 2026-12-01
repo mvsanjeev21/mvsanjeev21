@@ -1,70 +1,17 @@
+<!-- =====================================================
+     SANJEEV M.V. | GITHUB PROFILE README
+     Theme: Midnight Purple • Electric Blue • Neon Cyan
+====================================================== -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:050816,25:11133A,55:34206B,80:087FA5,100:050816&text=SANJEEV%20M.V.&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20DATA%20SCIENCE%20%7C%20DEVELOPER%20%7C%20INNOVATOR&descSize=16&descAlignY=58&descColor=65E7FF"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:090014,35:25105B,70:075985,100:00D9FF&text=SANJEEV%20M.V.&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%7C%20DATA%20SCIENCE%20%7C%20WEB%20DEVELOPMENT&descSize=14&descAlignY=58&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=60E7FF&center=true&vCenter=true&width=750&lines=Welcome+to+my+Digital+Space;Exploring+Artificial+Intelligence;Building+MVCORE+AI+Assistant;Developing+RideGuard-AI;Dream+%E2%80%A2+Create+%E2%80%A2+Innovate"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%26+Data+Science;Building+Ideas+Into+Projects;Exploring+AI+%26+Technology;Learning.+Creating.+Innovating." />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=mvsanjeev21&style=for-the-badge&color=087FA5&label=PROFILE+VISITORS"/>
-<img src="https://img.shields.io/github/followers/mvsanjeev21?style=for-the-badge&logo=github&color=34206B&labelColor=080B18"/>
-<img src="https://img.shields.io/github/stars/mvsanjeev21?style=for-the-badge&logo=github&color=087FA5&labelColor=080B18"/>
-
-</div>
-
----
-
-<table>
-<tr>
-<td width="60%" valign="middle">
-
-# 👋 HELLO, I'M SANJEEV!
-
-### AI & Data Science Student
-
-I'm an aspiring developer exploring Artificial Intelligence, Data Science and modern technology.
-
-🎓 KPR Institute of Engineering and Technology
-
-🤖 Creating MVCORE — Personal AI Assistant
-
-🛡️ Developing RideGuard-AI
-
-💻 Exploring Web Development
-
-🚀 Participating in Hackathons & Technical Projects
-
-🌱 Continuously learning and building.
-
-</td>
-
-<td width="40%" align="center">
-
-<img src="https://placehold.co/400x500/080B18/60E7FF?text=SANJEEV%0AM.V.&font=montserrat" width="100%" alt="Sanjeev M.V. Placeholder Portrait"/>
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-# ⚡ TECH STACK
-
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=c,python,html,css,js&theme=dark"/>
-
-### Tools
-
-<img src="https://skillicons.dev/icons?i=github,git,vscode,figma&theme=dark"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-9D5CFF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DATA_SCIENCE-087FA5?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/WEB_DEVELOPMENT-00D9FF?style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=mvsanjeev21&label=PROFILE%20VIEWS&color=6C3BFF&style=for-the-badge" />
 
 </div>
 
@@ -72,7 +19,35 @@ I'm an aspiring developer exploring Artificial Intelligence, Data Science and mo
 
 <div align="center">
 
-# 🚀 PROJECTS
+# `01` — ABOUT ME
+
+### Hello, I'm Sanjeev M.V. 👋
+
+**B.E. Artificial Intelligence and Data Science**  
+KPR Institute of Engineering and Technology
+
+I'm interested in exploring technology, building creative projects, and learning how Artificial Intelligence can solve real-world problems.
+
+</div>
+
+---
+
+<div align="center">
+
+## `02` — TECHNOLOGY INTERESTS
+
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-16102D?style=for-the-badge&logo=openai&logoColor=00E5FF"/>
+<img src="https://img.shields.io/badge/Data%20Science-16102D?style=for-the-badge&logo=databricks&logoColor=00E5FF"/>
+<img src="https://img.shields.io/badge/Web%20Development-16102D?style=for-the-badge&logo=googlechrome&logoColor=00E5FF"/>
+<img src="https://img.shields.io/badge/Hackathons-16102D?style=for-the-badge&logo=github&logoColor=00E5FF"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## `03` — PROJECTS
 
 </div>
 
@@ -80,27 +55,24 @@ I'm an aspiring developer exploring Artificial Intelligence, Data Science and mo
 <tr>
 <td width="50%" align="center">
 
-## 🤖 MVCORE
+### 🛡️ RideGuard-AI
 
-<img src="https://img.shields.io/badge/PERSONAL_AI_ASSISTANT-9D5CFF?style=for-the-badge"/>
+An AI-focused project exploring safety-oriented ride solutions.
+
+<a href="https://mvsanjeev21.github.io/RideGuard-AI/">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-00CFFF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
+</a>
+
+</td>
+<td width="50%" align="center">
+
+### 🤖 MVCORE
 
 **Advanced System for Thinking, Reasoning & Assistance**
 
-A personal AI assistant project focused on creating an intelligent digital assistant experience.
+A personal AI assistant project.
 
-</td>
-
-<td width="50%" align="center">
-
-## 🛡️ RideGuard-AI
-
-<img src="https://img.shields.io/badge/WOMEN'S_SAFETY_PROJECT-00D9FF?style=for-the-badge"/>
-
-An AI-focused women's safety project.
-
-<a href="https://mvsanjeev21.github.io/RideGuard-AI/">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-087FA5?style=for-the-badge"/>
-</a>
+<img src="https://img.shields.io/badge/AI%20PROJECT-713BFF?style=for-the-badge&logo=openai&logoColor=white"/>
 
 </td>
 </tr>
@@ -110,25 +82,15 @@ An AI-focused women's safety project.
 
 <div align="center">
 
-# 📊 GITHUB ANALYTICS
+## `04` — GITHUB STATISTICS
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mvsanjeev21&show_icons=true&count_private=true&hide_border=true&bg_color=080B18&title_color=60E7FF&icon_color=9D5CFF&text_color=FFFFFF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mvsanjeev21&show_icons=true&hide_border=true&bg_color=090014&title_color=00E5FF&icon_color=8B5CF6&text_color=FFFFFF&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mvsanjeev21&layout=compact&hide_border=true&bg_color=080B18&title_color=60E7FF&text_color=FFFFFF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mvsanjeev21&layout=compact&hide_border=true&bg_color=090014&title_color=00E5FF&text_color=FFFFFF" />
 
-<br/><br/>
+<br/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=mvsanjeev21&hide_border=true&background=080B18&ring=00D9FF&fire=9D5CFF&currStreakLabel=60E7FF&sideLabels=60E7FF&dates=FFFFFF"/>
-
-</div>
-
----
-
-<div align="center">
-
-# 🌌 CONTRIBUTION ACTIVITY
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mvsanjeev21&bg_color=080B18&color=60E7FF&line=9D5CFF&point=00D9FF&area=true&area_color=34206B&hide_border=true"/>
+<img width="80%" src="https://streak-stats.demolab.com?user=mvsanjeev21&theme=transparent&hide_border=true&background=090014&ring=00E5FF&fire=8B5CF6&currStreakLabel=00E5FF&sideLabels=FFFFFF&dates=AAAAAA" />
 
 </div>
 
@@ -136,9 +98,9 @@ An AI-focused women's safety project.
 
 <div align="center">
 
-# 🐍 CONTRIBUTION SNAKE
+## `05` — CONTRIBUTION GRAPH
 
-<img width="100%" src="https://raw.githubusercontent.com/mvsanjeev21/mvsanjeev21/output/github-contribution-grid-snake.svg" alt="Contribution Snake"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mvsanjeev21&bg_color=090014&color=00E5FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true" />
 
 </div>
 
@@ -146,14 +108,14 @@ An AI-focused women's safety project.
 
 <div align="center">
 
-# 🌐 CONNECT WITH ME
+## `06` — CONNECT WITH ME
 
 <a href="https://github.com/mvsanjeev21">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=00E5FF"/>
 </a>
 
 <a href="https://mvsanjeev21.github.io/RideGuard-AI/">
-<img src="https://img.shields.io/badge/PROJECT-087FA5?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=00E5FF"/>
 </a>
 
 </div>
@@ -162,10 +124,8 @@ An AI-focused women's safety project.
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,30:11133A,60:34206B,100:087FA5&height=170&section=footer"/>
+### `ALWAYS LEARNING • ALWAYS BUILDING`
 
-# ✦ DREAM BIG. BUILD SMART. INNOVATE ALWAYS. ✦
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=60E7FF&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!;Keep+Learning.+Keep+Building.;See+You+In+The+Next+Project!"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:00D9FF,45:25105B,100:090014"/>
 
 </div>
